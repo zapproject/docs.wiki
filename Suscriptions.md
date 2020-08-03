@@ -1,0 +1,1 @@
+Beside query/response data service, Zap platform also provides option for Oracle to offer subscription services using the same Bonding Curve pricing model and dots as payment
