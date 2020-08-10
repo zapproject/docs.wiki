@@ -1,4 +1,4 @@
-Terms of the Zap ecosystem explained
+# Terms of the Zap ecosystem explained
 
 ## Provider : 
 
