@@ -2,10 +2,10 @@ Terms of the Zap ecosystem explained
 
 ## Provider : An Oracle creator
 
-## Endpoint:
+## Endpoint: An Oracle function, the data you're requesting from the Oracle. Resides at an (x,y) coordinate on a fixed point curve
 
-## Oracle:
+## Oracle: TODO
 
-## Bonding Curve:
+## Bonding Curve: TODO
 
-## DOTS: 
+## DOTS: Native token of the ZAP Ecosystem, received 
