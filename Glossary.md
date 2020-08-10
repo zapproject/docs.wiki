@@ -8,3 +8,4 @@ Terms of the Zap ecosystem explained
 
 ## Bonding Curve:
 
+## DOTS: 
