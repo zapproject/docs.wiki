@@ -14,7 +14,16 @@ Zap utilizes blockchain to provide a platform for three main purposes:
 
 * Oracles (otherwise known as data providers): provide data and/or join with data providers in the provision of a decentralized data feed service. Then, you can use a bonding curve pricing model (built into the zap contracts) to determine the price for your data and receive ZAP token as payment when users' response is received.
 
-* 
+Oracles can provide data or services through:
+
+1. Queries/Response method:
+
+2. Subscription method:
+* Data consumers:
+
+* Individuals & Companies:
+
+
 
 * 
 
