@@ -9,3 +9,12 @@ Zap utilizes blockchain to provide a platform for three main purposes:
 * Subscription services
 
 * Token Providers that create 'bonding curves' which mint [ERC20](https://eips.ethereum.org/EIPS/eip-20) (as well as other token standards, that can be used for crowdfunding and other various DApp applications.
+
+## Who is the Zap platform for ?
+
+* Oracles (otherwise known as data providers): provide data and/or join with data providers in the provision of a decentralized data feed service. Then, you can use a bonding curve pricing model (built into the zap contracts) to determine the price for your data and receive ZAP token as payment when users' response is received.
+
+* 
+
+* 
+
