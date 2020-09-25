@@ -16,7 +16,7 @@ Zap utilizes blockchain to provide a platform for three main purposes:
 
 Oracles can provide data or services through:
 
-1. Queries/Response method:
+1. Queries/Response method: Oracles will listen to queries in the form of an event occurring on the blockchain, respond to those queries with data, and receive Zap token as payment.
 
 2. Subscription method:
 * Data consumers:
@@ -25,5 +25,5 @@ Oracles can provide data or services through:
 
 
 
-* 
+
 
