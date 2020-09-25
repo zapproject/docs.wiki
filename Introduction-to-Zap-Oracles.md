@@ -8,4 +8,4 @@ Zap utilizes blockchain to provide a platform for three main purposes:
 
 * Subscription services
 
-* Token Providers that create 'bonding curves' which mint [ERC20]() (as well as other token standards, that can be used for crowdfunding and other various DApp applications.
+* Token Providers that create 'bonding curves' which mint [ERC20](https://eips.ethereum.org/EIPS/eip-20) (as well as other token standards, that can be used for crowdfunding and other various DApp applications.
