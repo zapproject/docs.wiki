@@ -33,6 +33,30 @@ Oracles can provide data or services through:
 
 # Using bonding curve with dots in Zap contracts
 
+### Example
+
+# Introducing Zap Contracts
+
+# Create your first Oracle
+
+1. Registering Zap Oracle
+
+2. Create your first data Endpoint
+
+3. Different way to provide data
+
+* On-chain Oracle
+
+* Off-chain Oracle
+
+* Subscription Oracle
+
+# Getting Data Feeds
+
+* On-chain Users:
+
+* Off-chain Users
+
 
 
 
