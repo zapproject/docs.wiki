@@ -1,6 +1,6 @@
 Introduction to the Zap platform, smart contracts, bonding curve(s) and tools.
 
-## What is the Zap platform ?
+# What is the Zap platform ?
 
 Zap utilizes blockchain to provide a platform for three main purposes:
 
@@ -10,7 +10,7 @@ Zap utilizes blockchain to provide a platform for three main purposes:
 
 * Token Providers that create 'bonding curves' which mint [ERC20](https://eips.ethereum.org/EIPS/eip-20) (as well as other token standards, that can be used for crowdfunding and other various DApp applications.
 
-## Who is the Zap platform for ?
+# Who is the Zap platform for ?
 
 * Oracles (otherwise known as data providers): provide data and/or join with data providers in the provision of a decentralized data feed service. Then, you can use a bonding curve pricing model (built into the zap contracts) to determine the price for your data and receive ZAP token as payment when users' response is received.
 
@@ -18,12 +18,20 @@ Oracles can provide data or services through:
 
 1. Queries/Response method: Oracles will listen to queries in the form of an event occurring on the blockchain, respond to those queries with data, and receive Zap token as payment.
 
-2. Subscription method:
+2. Subscription method: Oracles can receive Zap token as payment for a subscription which lasts for a period of certain blocks depending on the set price. Also Oracles provide data continuously to consumers that have subscriptions in the boundaries of that period.
 
-* Data consumers:
+* Data consumers: Consumers looking for a methodology to purchase data as well as developers searching for a way to integrate decentralized data into their Apps can benefit from the inclusion of Oracles.
 
-* Individuals & Companies:
+* Individuals & Companies: Entities can engage with the tokenized services built into the Zap smart contract layer in a simple, secure, and decentralized fashion in order to release their own tokens with a bonding curve pricing mechanism, providing a sound incentive for early adopters.
 
+# Zap & the bonding curve pricing model
+
+## What are "dots" ?
+
+## Dots usage
+
+
+# Using bonding curve with dots in Zap contracts
 
 
 
