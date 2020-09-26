@@ -26,6 +26,8 @@ Oracles can provide data or services through:
 
 # Zap & the bonding curve pricing model
 
+The Zap platform utilizes bonding curve mechanics as the pricing mechanism for providers (Oracles/services). Oracles use bonding curves to set price structure for various proposed data feeds. This bonding curve serves not only as a pricing model to reward early users
+
 ## What are "dots" ?
 
 ## Dots usage
@@ -57,6 +59,9 @@ Oracles can provide data or services through:
 
 * Off-chain Users
 
+Linked Articles:
 
+* https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881
 
+* https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17
 
