@@ -26,9 +26,14 @@ Oracles can provide data or services through:
 
 # Zap & the bonding curve pricing model
 
-The Zap platform utilizes bonding curve mechanics as the pricing mechanism for providers (Oracles/services). Oracles use bonding curves to set price structure for various proposed data feeds. This bonding curve serves not only as a pricing model to reward early users
+The Zap platform utilizes bonding curve mechanics as the pricing mechanism for providers (Oracles/services). Oracles use bonding curves to set price structure for various proposed data feeds. This bonding curve serves not only as a pricing model to reward early users and ensure price stability (in the case of a flat, [insert eq. here] bonding curve) but also as a methodology for users to speculate on your data feeds.
 
 ## What are "dots" ?
+
+Dots is currency within the Zap Oracle Ecosystem. Oracle define Endpoints on a bonding curve in order to determine the price of Zap tokens on each dot on the bonding curve. Users can spend Zap tokens in order to bond to Endpoints snd receive dots. Dots exist only within the Zap smart contract platform to facilitate User to Oracle transactions. Dots cannot be moved outside the platform.
+
+
+
 
 ## Dots usage
 
