@@ -30,7 +30,7 @@ The Zap platform utilizes bonding curve mechanics as the pricing mechanism for p
 
 ## What are "dots" ?
 
-Dots is currency within the Zap Oracle Ecosystem. Oracle define Endpoints on a bonding curve in order to determine the price of Zap tokens on each dot on the bonding curve. Users can spend Zap tokens in order to bond to Endpoints snd receive dots. Dots exist only within the Zap smart contract platform to facilitate User to Oracle transactions. Dots cannot be moved outside the platform.
+Dots are currency within the Zap Oracle Ecosystem. Oracle define Endpoints on a bonding curve in order to determine the price of Zap tokens on each dot on the bonding curve. Users can spend Zap tokens in order to bond to Endpoints snd receive dots. Dots exist only within the Zap smart contract platform to facilitate User to Oracle transactions. Dots cannot be moved outside the platform.
 
 
 
