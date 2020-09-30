@@ -39,8 +39,28 @@ Users who hold dots are not only incentivized to bring others to participate in 
 
 ## Dots usage
 
+* Dots can be used to query an Oracle Endpoint's data feed ```1 DOT = 1 QUERY```
+
+
+* Dots can be used to start a subscription service with an Endpoint ```1 DOT = 1 Block```
+
+* Dots can be used for speculation to profit on an Endpoint's bonding curve
+
 
 # Using bonding curve with dots in Zap contracts
+
+* The Zap bondage contract helps users and Oracles establish their data feed transactions. Users **bond** ZAP tokens for dots at a price set by the Oracle at a specific Endpoint location or **unbond** dots that are already bound to a specific endpoint for ZAP tokens.
+
+* Bond and Unbond processes allow users to purchase dots with ZAP token and redeem dots, receiving ZAP token in return. The processes can be simplified as follows:
+   * Bond Zap tokens => Receive Dots => spend Dots on queries/subscriptions
+   * Unbond Dots => Receive Zap tokens at the price of the Dots on the bonding curve
+
+* The ZAP tokens required/issued during bonding/unbonding can be determined by 2 factors:
+   * Bonding curve price
+   * Current amount of bound dots on that Endpoint
+
+## Dots are used to pay for queries, subscribe to a service, and also for Endpoint speculation: users can accrue more ZAP tokens, through the prediction of whether an Endpoint will have an increased numbers of Dots bound to it in the future.
+
 
 ### Example
 
