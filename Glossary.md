@@ -18,6 +18,8 @@ TODO
 
 ## DOTS:
 
+Oracle-specific integer value
+
 Native token of the ZAP Ecosystem, received 
 
 Broad term to describe the subtokens of the Zap Ecosystem
