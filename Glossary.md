@@ -19,3 +19,5 @@ TODO
 ## DOTS:
 
 Native token of the ZAP Ecosystem, received 
+
+Broad term to describe the subtokens of the Zap Ecosystem
