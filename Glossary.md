@@ -1,8 +1,10 @@
 # Terms of the Zap ecosystem explained
 
-## Provider : 
+## Provider: 
 
 An Oracle creator
+
+## Token Provider:
 
 ## Endpoint: 
 
