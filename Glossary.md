@@ -22,6 +22,10 @@ TODO
 
 Oracle-specific integer value
 
+According to the whitepaper: 
+
+```Dots can be used to query their oracle or destroyed to release ZAP from their respective oracle. One Dot is equal to one query to its respective oracle, and is non-exchangeable and indivisible. A Dot is not a token, and is only an integer value. The amount of ZAP necessary to bond to produce one Dot is determined by a price/supply curve delineated by the data provider during oracle creation, and is designed to introduce several dynamic economic mechanisms for incentivizing oracle curation by creators, subscribers, and speculators alike.```
+
 Native token of the ZAP Ecosystem, received 
 
 Broad term to describe the subtokens of the Zap Ecosystem
