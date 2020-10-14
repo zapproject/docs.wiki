@@ -32,3 +32,7 @@ Broad term to describe the subtokens of the Zap Ecosystem
 
 ## Subscriber
 
+
+## Speculator
+
+```A ​speculator ​​is defined as any actor who may have no interest in using, receiving or transferring particular data, but whose interest instead lies in projecting or predicting which oracles (and their related data flows) may become more useful or in demand in the future, and maximizing their current supply of Zap.```
