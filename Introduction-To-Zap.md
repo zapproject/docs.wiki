@@ -79,11 +79,13 @@ _**Bob can earn more Zap tokens with bonding and unbonding dots without using do
 
 * Bob is predicting that this endpoint will be popular, he bonds 1 dot for the price of 14 ZAP
 * Alice's Endpoint now has 3 dots bound to it
-The next user bonds 1 dot to Alice at the price of 5+4^2 = 21 ZAP
-If Bob unbonds his dot now instead of using it to query or subscribe, he can receive 21 ZAP instead of 14 ZAP he has paid
-Other user will have 14 ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
+* The next user bonds 1 dot to Alice at the price of 5+4^2 = 21 ZAP
+* If Bob unbonds his dot now instead of using it to query or subscribe, he can receive 21 ZAP instead of 14 ZAP he has paid
+* Other user will have 14 ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
+
+
 Introducing Zap Contracts
-To achieve this goal, Zap contracts are created on Ethereum blockchain ( Mainnet and Kovan Testnet available). Zap contracts is the backbone for the platform and include keys features:
+To achieve this goal, Zap contracts are created on Ethereum blockchain (Mainnet and Kovan Testnet available). Zap contracts is the backbone for the platform and include keys features:
 Facilitate Oracles/Service creation with bonding curve pricing model
 Zap Token management
 Facilitate data queries and response
