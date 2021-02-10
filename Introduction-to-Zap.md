@@ -1,4 +1,4 @@
-Introduction to the Zap platform, smart contracts, bonding curve(s) and tools.
+**Introduction to the Zap platform, smart contracts, bonding curve(s) and tools.**
 
 # What is the Zap platform ?
 
