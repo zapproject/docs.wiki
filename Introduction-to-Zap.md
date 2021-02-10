@@ -63,6 +63,23 @@ Users who hold dots are not only incentivized to bring others to participate in 
 
 
 ### Example
+* Alice is an Oracle that offers Endpoint  Price Prediction  with bonding curve 5 + x^2
+* This Endpoint has 1 Dots bound to it by some users
+* Bob decide to purchase 1 query (1 dot) to trigger his on-chain contract
+* The current dot price is 5+2^2 = 9 ZAP
+* Bob bonds 55 ZAP, to Alice Price Prediction Endpoint, receiving 1 dot in escrow
+* Bob then query the Endpoint using his contract , 1 dot is transferred from his ownership to Alice ownership, Bob's contract receives the response and * triggers a function.
+* Alice now has 2 dots bond, with 1 dot under her ownership that she can unbond and receive 9 Zap tokens (assuming no other dots are used or being unbond)
+* Next dot's price will be  5+3^2 = 14 ZAP
+
+**Bob can earn more Zap tokens with bonding and unbonding dots without using dots for any data services in this example :**
+
+* Bob is predicting that this endpoint will be popular, he bonds 1 dot for the price of 14 ZAP
+* Alice's Endpoint now has 3 dots bound to it
+* The next user bonds 1 dot to Alice at the price of 5+4^2 = 21 ZAP
+* If Bob unbonds his dot now instead of using it to query or subscribe, he can receive 21 ZAP instead of 14 ZAP he has paid
+* Other user will have 14 ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
+
 
 # Introducing Zap Contracts
 
