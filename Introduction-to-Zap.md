@@ -1,6 +1,6 @@
 # INTRODUCTION TO ZAP
 
-****_Introduction to the Zap Platform, Oracles, Contracts, Bonding Curves & Tools_****
+****_Introduction to the ZAP Platform, Oracles, Contracts, Bonding Curves & Tools_****
 
 ## What Is ZAP?
 
@@ -30,7 +30,7 @@ The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentral
 
 
 
-## Zap & Bonding Curve Pricing Model
+## ZAP & Bonding Curve Pricing Model
  
 The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for providers (e.g., Oracles, Services). Oracles use a Bonding Curve to set the price structure for each data feed. This Bonding Curve (a) serves as a pricing model to encourage early users, (b) ensures price stability (i.e., in the case of flat Bonding Curve), and/or (c) encourages price speculation of the data feed.
 
@@ -58,7 +58,7 @@ _More information about curation market:_
 
 
 
-## Using Bonding Curves w/Dots in Zap Contracts
+## Using Bonding Curves w/Dots in ZAP Contracts
 
 * ZAP Contract bonds help users and Oracles establish their data-feed service transactions in several ways:
   
@@ -116,7 +116,7 @@ triggers a function.
 * Other user will have 14 $ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
 
 
-## Introducing Zap Contracts
+## Introducing ZAP Contracts
 
 To achieve this goal, ZAP Contracts are created on Ethereum blockchain (Mainnet and Kovan Testnet also available). ZAP Contracts is the backbone for the platform and include keys features:
 
