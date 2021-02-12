@@ -46,7 +46,9 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
 ### DOT Usage
 
 * DOTS are used to query an Oracle's endpoint for data feed, 1 DOT = 1 QUERY
+
 * DOTS are used to start a subscription service with an Endpoint 1 DOT = 1 BLOCK TIME
+
 * DOTS are used for speculating and profiting on accurate prediction of an Endpoint's Bonding Curve
 
 
