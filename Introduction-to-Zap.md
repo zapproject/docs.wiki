@@ -143,7 +143,7 @@ After you successfully register your information with ZAP Registry, time to crea
 
 ###  Create Your First Data Endpoint
 
-A data Endpoint is one particular data service under a Zap Oracle. A Zap Oracles provides an unlimited number of Endpoints for different data they want to provide.
+A data Endpoint is one particular data service under a ZAP Oracle. A ZAP Oracles provides an unlimited number of Endpoints for different data they want to provide.
 
 Endpoint consist of:
 
@@ -153,7 +153,7 @@ Endpoint consist of:
 
 * Params: extra metadata about this endpoint
 
-To create an Endpoint, you register that Endpoint with the Zap Registry contract with method initiateProviderEndpoint with all the information required, using your Oracle's address. Once initiated, the Endpoint is visible to all users and you can start listening to Query or Subscription to provide data. 
+To create an Endpoint, you register that Endpoint with the ZAP Registry contract with method initiateProviderEndpoint with all the information required, using your Oracle's address. Once initiated, the Endpoint is visible to all users and you can start listening to Query or Subscription to provide data. 
  
 **But wait, how do Queries and Subscription work ? Let's break that down...**
 
