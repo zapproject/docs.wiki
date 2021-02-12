@@ -59,9 +59,9 @@ _In the example above, a total of 80 DOTS have been bonded. The current bond (ak
 
 
 
-**_ZAP-term CLI tool provides options for calculating price of DOTS_**
+* **_ZAP-term CLI tool provides options for calculating price of DOTS_**
 
-**_Web admin can provide visualization for reviewing price of DOTS_**
+* **_Web admin can provide visualization for reviewing price of DOTS_**
 
 
 ## II. Keys to Bonding & Unbonding
