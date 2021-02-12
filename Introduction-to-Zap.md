@@ -2,7 +2,7 @@
 
 ****_Introduction to the ZAP Platform, Oracles, Contracts, Bonding Curves & Tools_****
 
-## What Is ZAP?
+## What is ZAP?
 
 The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentralized platform that enables:
 
@@ -15,7 +15,7 @@ The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentral
 * Creation of other Ethereum tokens (e.g., ERC20 & others) via Bonding Curves that are used for crowdfunding and other Dapp variations
 
 
-## Who Can Benefit From ZAP?
+## Who can Benefit from ZAP?
 
 
 **Data Providers (ZAP Oracles):** Provide your data or join other data-providers in a decentralized data-feed service. You use a Bonding Curve pricing model built into ZAP Contracts to determine the price for your data and receive $ZAP as payment when responding to users. Your ZAP Oracle provides data or services through:
