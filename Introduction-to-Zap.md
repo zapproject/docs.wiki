@@ -99,7 +99,7 @@ _More information about curation market:_
 * Bob then query the Endpoint using his contract , 1 (DOT) is transferred from his ownership to Alice ownership, Bob's contract receives the response and 
 triggers a function.
 
-* Alice now has 2 (DOTS) bond, with 1 dot under her ownership that she can unbond and receive 9 $ZAP (assuming no other (Dots) are used or being unbond)
+* Alice now has 2 (DOTS) bond, with 1 DOT under her ownership that she can unbond and receive 9 $ZAP (assuming no other (Dots) are used or being unbond)
 
 * Next (DOTS) price will be  5+3^2 = 14 $ZAP
 
