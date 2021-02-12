@@ -159,7 +159,7 @@ To create an Endpoint, you register that Endpoint with the ZAP Registry contract
  
 **But wait, how do Queries and Subscription work ? Let's break that down...**
 
-###  Different Ways To Provide Data
+## Different Ways To Provide Data
 
 ZAP Oracles provide data in several ways and there are several ZAP Contract options for flexibility and better users experience. For each use case, there is a template to help speed up the process:
  
