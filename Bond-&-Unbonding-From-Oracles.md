@@ -17,7 +17,7 @@
 * The Y-axis of the curve shows the current price of each dot in $ZAP. The price of DOTS varies according to where the liquidity currently exists on the curve. 
  
 
-![](https://ibb.co/X7vt873)
+`<a href="https://imgbb.com/"><img src="https://i.ibb.co/tqWDXqx/bondingcurvee1.png" alt="bondingcurvee1" border="0"></a>`
 
 
 
