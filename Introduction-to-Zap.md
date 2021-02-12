@@ -38,7 +38,7 @@ The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for p
 
 ### Welcome To "Dots"
  
-‘Dots’ are currencies within the Zap Oracles Ecosystem. Oracles define the Endpoint on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive dots. Dots only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. Dots can't be moved outside of the platform.
+‘Dots’ are currencies within the Zap Oracles Ecosystem. Oracles define the Endpoint on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive dots. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform.
  
 Users holding DOTS are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the ZAP Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
 
