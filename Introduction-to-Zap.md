@@ -38,16 +38,16 @@ The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for p
 
 ### Welcome To "Dots"
  
-‘Dots’ are currencies within the Zap Oracles Ecosystem. Oracles define the Endpoint on the Bonding Curve to determine the price in $ZAP of each dot on that curve. Then, users spend $ZAP to bond to and receive dots. Dots only exist within the Zap Contracts platform to facilitate Users-Oracles transactions. Dots can't be moved outside of the platform.
+‘Dots’ are currencies within the Zap Oracles Ecosystem. Oracles define the Endpoint on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive dots. Dots only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. Dots can't be moved outside of the platform.
  
-Users holding dots are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the Zap Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
+Users holding DOTS are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the ZAP Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
 
 
-### Dot Usage
+### DOT Usage
 
-* Dots are used to query an Oracle's endpoint for data feed, 1 DOT = 1 QUERY
-* Dots are used to start a subscription service with an Endpoint 1 DOT = 1 BLOCK TIME
-* Dots are used for speculating and profiting on accurate prediction of an Endpoint's Bonding Curve
+* DOTS are used to query an Oracle's endpoint for data feed, 1 DOT = 1 QUERY
+* DOTS are used to start a subscription service with an Endpoint 1 DOT = 1 BLOCK TIME
+* DOTS are used for speculating and profiting on accurate prediction of an Endpoint's Bonding Curve
 
 
 
@@ -58,7 +58,7 @@ _More information about curation market:_
 
 
 
-## Using Bonding Curves w/Dots in ZAP Contracts
+## Using Bonding Curves w/DOTS in ZAP Contracts
 
 * ZAP Contract bonds help users and Oracles establish their data-feed service transactions in several ways:
   
