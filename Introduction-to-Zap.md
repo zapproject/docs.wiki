@@ -33,7 +33,8 @@ The Zap Protocol (Zap.org) utilizes blockchain technology to provide a decentral
 ## Zap & Bonding Curve Pricing Model
  
 The Zap Platform utilizes Bonding Curve mechanics as the pricing mechanism for providers (e.g., Oracles, Services). Oracles use a Bonding Curve to set the price structure for each data feed. This Bonding Curve (a) serves as a pricing model to encourage early users, (b) ensures price stability (i.e., in the case of flat Bonding Curve), and/or (c) encourages price speculation of the data feed.
-* * 
+
+
 
 ### Welcome To "Dots"
  
@@ -56,77 +57,135 @@ Introducing Curation Markets: Trade Popularity of Memes & Information (with code
 [Curation Markets is a model that allows groups to more effectively coordinate & earn from value they co-create around shared goals.](https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881)
 
 
-medium.com
-https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17
-blog.relevant.community
-Using Bonding Curves w/Dots in Zap Contracts
-
-ZAap Contract bonds help users and Oracles establish their data-feed service transactions in several ways:
-Users Bond $ZAP for dots at a price set by Oracle on specific data feeds Endpoint or
-Users Unbond dots that are already bound to specific Endpoint for $ZAP
-
-The Bond/Unbond process allows users to purchase (Dots) with $ZAP and redeem dots to have the $ZAP sent to their address. The processes is:
-Bond $ZAP -> Receive (Dots) -> Spend (Dots) on queries/subscriptions
-Unbond unused (Dots) -> Received $ZAP back at price of the (Dots) on the Bonding Curve
 
 
-The $ZAP amount that will be required at bond or be refunded at unbond can be determined by 2 factors:
-Bonding Curve price
-Current bound (Dots) on that Endpoint
-Dots can be used not only to pay for queries, subscription service, but also for Endpoints speculation, Users can make more $ZAP by predicting if the Endpoint will have more dots bound to it in the future
-Example
-Alice is an Oracle that offers Endpoint  Price Prediction  with Bonding Curve 5 + x^2
-This Endpoint has 1 (Dots) bound to it by some users
-Bob decide to purchase 1 query (1 dot) to trigger his on-chain contract
-The current (Dot) price is 5+2^2 = 9 $ZAP
-Bob bonds 55 $ZAP, to Alice Price Prediction Endpoint, receiving 1 (Dot) in escrow
-Bob then query the Endpoint using his contract , 1 (Dot) is transferred from his ownership to Alice ownership, Bob's contract receives the response and triggers a function.
-Alice now has 2 (Dots) bond, with 1 dot under her ownership that she can unbond and receive 9 $ZAP (assuming no other (Dots) are used or being unbond)
-Next (Dots) price will be  5+3^2 = 14 $ZAP
-Bob can earn more $ZAP with bonding and unbonding dots without using (Dots) for any data services in this example :
-Bob is predicting that this endpoint will be popular, he bonds 1 (Dot) for the price of 14 $ZAP
-Alice's Endpoint now has 3 (Dots) bound to it
-The next user bonds 1 (Dot) to Alice at the price of 5+4^2 = 21 $ZAP
-If Bob unbonds his (Dot) now instead of using it to query or subscribe, he can receive 21 $ZAP instead of 14 $ZAP he has paid
-Other user will have 14 $ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
-Introducing Zap Contracts
+## Using Bonding Curves w/Dots in Zap Contracts
+
+* ZAP Contract bonds help users and Oracles establish their data-feed service transactions in several ways:
+  
+  *  Users Bond $ZAP for dots at a price set by Oracle on specific data feeds Endpoint or
+
+  * Users Unbond dots that are already bound to specific Endpoint for $ZAP
+
+* The Bond/Unbond process allows users to purchase (Dots) with $ZAP and redeem dots to have the $ZAP sent to their address. The processes is:
+
+  * Bond $ZAP -> Receive (Dots) -> Spend (Dots) on queries/subscriptions
+
+  * Unbond unused (Dots) -> Received $ZAP back at price of the (Dots) on the Bonding Curve
+
+
+* The $ZAP amount that will be required at bond or be refunded at unbond can be determined by 2 factors:
+  
+  * Bonding Curve price
+
+  * Current bound (Dots) on that Endpoint
+
+
+**_Dots can be used not only to pay for queries, subscription service, but also for Endpoints speculation, Users can make more $ZAP by predicting if the Endpoint will have more dots bound to it in the future_**
+
+
+
+## Example
+
+* Alice is an Oracle that offers Endpoint  Price Prediction  with Bonding Curve 5 + x^2
+
+* This Endpoint has 1 (Dots) bound to it by some users
+
+* Bob decide to purchase 1 query (1 dot) to trigger his on-chain contract
+
+* The current (Dot) price is 5+2^2 = 9 $ZAP
+
+* Bob bonds 55 $ZAP, to Alice Price Prediction Endpoint, receiving 1 (Dot) in escrow
+
+* Bob then query the Endpoint using his contract , 1 (Dot) is transferred from his ownership to Alice ownership, Bob's contract receives the response and 
+triggers a function.
+
+* Alice now has 2 (Dots) bond, with 1 dot under her ownership that she can unbond and receive 9 $ZAP (assuming no other (Dots) are used or being unbond)
+
+* Next (Dots) price will be  5+3^2 = 14 $ZAP
+
+**Bob can earn more $ZAP with bonding and unbonding dots without using (Dots) for any data services in this example:**
+
+* Bob is predicting that this endpoint will be popular, he bonds 1 (Dot) for the price of 14 $ZAP
+
+* Alice's Endpoint now has 3 (Dots) bound to it
+
+* The next user bonds 1 (Dot) to Alice at the price of 5+4^2 = 21 $ZAP
+
+* If Bob unbonds his (Dot) now instead of using it to query or subscribe, he can receive 21 $ZAP instead of 14 $ZAP he has paid
+
+* Other user will have 14 $ZAP if they unbond after Bob, or they can speculate and wait for new user comes in and bond to increase the price
+
+
+## Introducing Zap Contracts
+
 To achieve this goal, Zap Contracts are created on Ethereum blockchain (Mainnet and Kovan Testnet also available). Zap Contracts is the backbone for the platform and include keys features:
-Facilitate Oracles/Service creation with Bonding Curve pricing model
-$ZAP management
-Facilitate data queries and response
-Manage Subscriptions
-Facilitate Token creation with Bonding Curve pricing model
-To learn more , check out our Zap Contracts section
-Create Your First Oracle
-1. Registering Zap Oracle
-When you create a Zap Oracle, it involves registering your custom information on a Registry contract, information such as public key, title, and unlimited parameters you can set under params , your Ethereum address that you use to register will be your Oracle's owner address and your identity within the data-provider’s ecosystem.
+
+* Facilitate Oracles/Service creation with Bonding Curve pricing model
+
+* $ZAP management
+
+* Facilitate data queries and response
+
+* Manage Subscriptions
+
+* Facilitate Token creation with Bonding Curve pricing model
+
+To learn more , check out our [ZAP Contracts](https://zapproject.gitbook.io/zapproject/zap-contracts) section
+
+
+## Create Your First Oracle
+
+###   Registering Zap Oracle
+
+When you create a Zap Oracle, it involves registering your custom information on a Registry contract, information such as public key, title, and unlimited parameters you can set under params, your Ethereum address that you use to register will be your Oracle's owner address and your identity within the data-provider’s ecosystem.
+
 After you successfully register your information with Zap Registry, time to create your first data Endpoint , to tell users you have particular data to provide. You can create as many Endpoints as you want.
-2. Create Your First Data Endpoint
+
+###  Create Your First Data Endpoint
+
 A data Endpoint is one particular data service under a Zap Oracle. A Zap Oracles provides an unlimited number of Endpoints for different data they want to provide.
+
 Endpoint consist of:
-Name: description or title of data service you want to provide
-Curve: an equation of the endpoint's data price, or Bonding Curve
-Params: extra metadata about this endpoint
+
+* Name: description or title of data service you want to provide
+
+* Curve: an equation of the endpoint's data price, or Bonding Curve
+
+* Params: extra metadata about this endpoint
+
 To create an Endpoint, you register that Endpoint with the Zap Registry contract with method initiateProviderEndpoint with all the information required, using your Oracle's address. Once initiated, the Endpoint is visible to all users and you can start listening to Query or Subscription to provide data. 
  
 But wait, how do Queries and Subscription work ? Let's break that down...
-3. Different Ways To Provide Data
+
+###  Different Ways To Provide Data
+
 Zap Oracles provide data in several ways and there are several Zap Contract options for flexibility and better users experience. For each use case, there is a template to help speed up the process:
  
  
-Case 1 - On-chain Oracle:
-Oracle is an Ethereum contract that receives a query from the user and responds by either emitting a response event or calling the user's contract callback method.
+**Case 1 - On-chain Oracle:**
 
-Case 2 - Off-chain Oracle:
-Endpoint that is NOT an Ethereum contract. This Oracle listens to a user's query using their own method. For example, a server listening to query events from the user and responding automatically. Oracle can choose to use Zap-term to watch and respond to the query in real-time manually. Responding can involve emitting events or calling user's callback method.
+* Oracle is an Ethereum contract that receives a query from the user and responds by either emitting a response event or calling the user's contract callback method.
 
-Case 3 - Subscription Oracle:
-An Oracle that doesn't watch for queries, but provides a subscription to a certain data set for a period of time the user wishes to enact through bonding & subscribing to the endpoint.
-Getting Data Feeds
+**Case 2 - Off-chain Oracle:**
+
+* Endpoint that is NOT an Ethereum contract. This Oracle listens to a user's query using their own method. For example, a server listening to query events from the user and responding automatically. Oracle can choose to use Zap-term to watch and respond to the query in real-time manually. Responding can involve emitting events or calling user's callback method.
+
+**Case 3 - Subscription Oracle:**
+ 
+* An Oracle that doesn't watch for queries, but provides a subscription to a certain data set for a period of time the user wishes to enact through bonding & subscribing to the endpoint.
+
+
+## Getting Data Feeds
+
 Users can receive data in multiple ways. Data-consumers can be (a) contracts that implement callback methods to receive data from Oracles, (b) applications that listen to response events emitted from Oracles, or (c) applications that use bond dots to receive data from encrypted communication with Oracles.
-On-chain Users:
+
+### On-chain Users:
+
 Zap Oracle users can be an Ethereum contract that requests data from Zap Oracle, thereby implementing a callback method to react to results received from Oracle.
-Off-chain Users:
+
+### Off-chain Users:
+
 Zap Oracle Users can also be any off-chain users/applications that receive data from Oracle. An example would be trading bots executing trades based on price response from Oracle. Another example would be an app that alerts based on weather information received from Oracle. You can use Zap-term to query and receive responses from Oracle manually.
 
 
