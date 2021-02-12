@@ -177,7 +177,7 @@ ZAP Oracles provide data in several ways and there are several ZAP Contract opti
 
 ## Getting Data Feeds
 
-Users can receive data in multiple ways. Data-consumers can be (a) contracts that implement callback methods to receive data from Oracles, (b) applications that listen to response events emitted from Oracles, or (c) applications that use bond dots to receive data from encrypted communication with Oracles.
+Users can receive data in multiple ways. Data-consumers can be (a) contracts that implement callback methods to receive data from Oracles, (b) applications that listen to response events emitted from Oracles, or (c) applications that use bond DOTS to receive data from encrypted communication with Oracles.
 
 ### On-chain Users:
 
