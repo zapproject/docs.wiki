@@ -6,9 +6,9 @@
 
 The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentralized platform that enables:
 
-* Full marketplace for data-providers
+* Marketplace for oracle data-providers
 
-* Individualized subscription services
+* Individualized oracle subscription services
 
 * Utilization of the $ZAP ERC20 token as the primary cryptocurrency in the ecosystem
 
