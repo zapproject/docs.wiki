@@ -189,4 +189,6 @@ ZAP Oracle users can be an Ethereum contract that requests data from ZAP Oracle,
 
 ZAP Oracle Users can also be any off-chain users/applications that receive data from Oracle. An example would be trading bots executing trades based on price response from Oracle. Another example would be an app that alerts based on weather information received from Oracle. You can use Zap-term to query and receive responses from Oracle manually.
 
+## Explore Zap Oracles at https://zap.org
+
 
