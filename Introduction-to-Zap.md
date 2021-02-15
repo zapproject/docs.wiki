@@ -58,6 +58,10 @@ _More information about curation market:_
 
 [Curation Markets is a model that allows groups to more effectively coordinate & earn from value they co-create around shared goals.](https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881)
 
+https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17
+
+
+
 
 
 
