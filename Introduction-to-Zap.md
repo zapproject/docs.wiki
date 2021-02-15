@@ -4,7 +4,7 @@
 
 ## What is ZAP?
 
-The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentralized platform that enables:
+The ZAP Protocol utilizes blockchain technology (Ethereum, and more!) to provide a decentralized platform to enable:
 
 * Marketplace for oracle data-providers
 
@@ -12,7 +12,7 @@ The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentral
 
 * Utilization of the $ZAP ERC20 token as the primary cryptocurrency in the ecosystem
 
-* Creation of other Ethereum tokens (e.g., ERC20 & others) via Bonding Curves that are used for crowdfunding and other Dapp variations
+* Creation of other Ethereum tokens (e.g., ERC20 & others) using Bonding Curves that are used for crowdfunding and many other Dapp variations
 
 
 ## Who can Benefit from ZAP?
@@ -20,25 +20,25 @@ The ZAP Protocol (Zap.org) utilizes blockchain technology to provide a decentral
 
 **Data Providers (ZAP Oracles):** Provide your data or join other data-providers in a decentralized data-feed service. You use a Bonding Curve pricing model built into ZAP Contracts to determine the price for your data and receive $ZAP as payment when responding to users. Your ZAP Oracle provides data or services through:
 
-* Queries/Response method: The Oracle listens to queries in form of an event that occurs on the blockchain, and responds to that query with the data, and receives $ZAP as payment.
+* Query/Response method: The Oracle listens to queries in form of an event that occurs on the blockchain, and responds to that query with the data, and receives $ZAP as payment.
 
-* Subscription method: The Oracle can receive $ZAP payment for a subscription that will last a certain amount of blocks depending on their price, and provide data continuously to consumers that have subscriptions in that period.
+* Subscription method: The Oracle can receive $ZAP payment for a subscription that will last a certain amount of [blocks](https://ethereum.org/en/developers/docs/blocks/) depending on its price, and provide data continuously to consumers that have subscriptions in that period.
 
 **Data-Consumers:** Users have a unique way to purchase data, while developers can utilize the library of integrated, decentralized data into their apps or dapps.
 
-****Individuals & Companies:**** Users innovate and design tokenized services built with ZAP contracts in a simple, secure and decentralized way. Secondarily, this enables minting their own tokens with a Bonding Curve pricing mechanism to provide good incentive for early adopters.
+****Individuals & Companies:**** Users innovate and design tokenized services built with ZAP contracts in a simple, secure and decentralized way. Secondarily, this enables minting their own tokens with a Bonding Curve pricing mechanism to provide incentive for early adopters.
 
 
 
 ## ZAP & Bonding Curve Pricing Model
  
-The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for providers (e.g., Oracles, Services). Oracles use a Bonding Curve to set the price structure for each data feed. This Bonding Curve (a) serves as a pricing model to encourage early users, (b) ensures price stability (i.e., in the case of flat Bonding Curve), and/or (c) encourages price speculation of the data feed.
+The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for data providers, otherwise known as [oracles](https://ethereum.org/en/developers/docs/oracles/#top). Zap oracles use a bonding curve to determine the price structure for each data feed. This bonding curve (a) serves as a pricing model to encourage early users, (b) ensures price stability (i.e., in the case of flat Bonding Curve), and/or (c) encourages price speculation of the data feed.
 
 
 
 ### Introducing 'Dots'
  
-‘Dots’ are currencies within the Zap Oracle Ecosystem. Oracles define an 'Endpoint' on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform.
+‘Dots’ are currencies within the Zap oracle ecosystem. Oracles define an 'endpoint', which is a specific bonding curve and data schema, to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform (Dots are not ERC20 tokens).
  
 Users holding DOTS are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the ZAP Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
 
@@ -49,7 +49,8 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
 
 * DOTS are used to start a subscription service with an Endpoint 1 DOT = 1 BLOCK TIME
 
-* DOTS are used for speculating and profiting on accurate prediction of an Endpoint's Bonding Curve
+* DOTS are used for speculating and profiting on an accurate prediction of the value of an endpoint's bonding curve and data feed.
+
 
 
 
