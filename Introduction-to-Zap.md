@@ -36,9 +36,9 @@ The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for p
 
 
 
-### Welcome To "Dots"
+### Introducing 'Dots'
  
-‘Dots’ are currencies within the Zap Oracles Ecosystem. Oracles define the Endpoint on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform.
+‘Dots’ are currencies within the Zap Oracle Ecosystem. Oracles define an 'Endpoint' on the Bonding Curve to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform.
  
 Users holding DOTS are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the ZAP Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
 
@@ -190,5 +190,4 @@ ZAP Oracle users can be an Ethereum contract that requests data from ZAP Oracle,
 ZAP Oracle Users can also be any off-chain users/applications that receive data from Oracle. An example would be trading bots executing trades based on price response from Oracle. Another example would be an app that alerts based on weather information received from Oracle. You can use Zap-term to query and receive responses from Oracle manually.
 
 ## Explore Zap Oracles at https://zap.org
-
 
