@@ -36,9 +36,9 @@ The ZAP Platform utilizes Bonding Curve mechanics as the pricing mechanism for d
 
 
 
-### Introducing 'Dots'
+### Introducing 'DOTS'
  
-‘Dots’ are currencies within the Zap oracle ecosystem. Oracles define an 'endpoint', which is a specific bonding curve and data schema, to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform (Dots are not ERC20 tokens).
+‘DOTS’ are currencies within the ZAP oracle ecosystem. Oracles define an 'endpoint', which is a specific bonding curve and data schema, to determine the price in $ZAP of each DOT on that curve. Then, users spend $ZAP to bond to and receive DOTS. DOTS only exist within the ZAP Contracts platform to facilitate Users-Oracles transactions. DOTS can't be moved outside of the platform (Dots are not ERC20 tokens).
  
 Users holding DOTS are incentivized to (**a**) bring others to participate in the same data feed and (**b**) bring competing oracles into the marketplace. Both of these require the bonding of $ZAP, which will reduce liquidity, driving up the underlying value of all oracles on the network. Data-providers are also incentivized to bring similar data providers onto the network, since oracles are more secure (and thus more profitable for the providers) when constructed from bundled data feeds from multiple providers. This is a unique aspect of the ZAP Oracles Ecosystem; that is, the encouragement of competition to add value to the network.
 
@@ -53,12 +53,11 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
 
 
 
+**More information about curation market:**
 
-_More information about curation market:_
+`https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881`
 
-[Curation Markets is a model that allows groups to more effectively coordinate & earn from value they co-create around shared goals.](https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881)
-
-https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17
+`https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-models-3784653f8b17`
 
 
 
@@ -87,19 +86,19 @@ https://blog.relevant.community/how-to-make-bonding-curves-for-continuous-token-
   * Current bound (DOTS) on that Endpoint
 
 
-**_DOTS can be used not only to pay for queries, subscription service, but also for Endpoints speculation, Users can make more $ZAP by predicting if the Endpoint will have more DOTS bound to it in the future_**
+**_`DOTS can be used not only to pay for queries, subscription service, but also for Endpoints speculation, Users can make more $ZAP by predicting if the Endpoint will have more DOTS bound to it in the future`_**
  
 
 
 ## Example
 
-* Alice is an Oracle that offers Endpoint  Price Prediction  with Bonding Curve 5 + x^2
+* Alice is an Oracle that offers Endpoint  Price Prediction  with Bonding Curve **5 + x^2**
 
 * This Endpoint has 1 (DOTS) bound to it by some users
 
 * Bob decide to purchase 1 query (1 DOT) to trigger his on-chain contract
 
-* The current (DOTS) price is 5+2^2 = 9 $ZAP
+* The current (DOTS) price is **5+2^2 = 9** $ZAP
 
 * Bob bonds 55 $ZAP, to Alice Price Prediction Endpoint, receiving 1 (DOT) in escrow
 
@@ -108,7 +107,7 @@ triggers a function.
 
 * Alice now has 2 (DOTS) bond, with 1 DOT under her ownership that she can unbond and receive 9 $ZAP (assuming no other (Dots) are used or being unbond)
 
-* Next (DOTS) price will be  5+3^2 = 14 $ZAP
+* Next (DOTS) price will be  **5+3^2 = 14** $ZAP
 
 **Bob can earn more $ZAP with bonding and unbonding DOTS without using (DOTS) for any data services in this example:**
 
@@ -116,7 +115,7 @@ triggers a function.
 
 * Alice's Endpoint now has 3 (DOTS) bound to it
 
-* The next user bonds 1 (DOT) to Alice at the price of 5+4^2 = 21 $ZAP
+* The next user bonds 1 (DOT) to Alice at the price of **5+4^2 = 21** $ZAP
 
 * If Bob unbonds his (DOT) now instead of using it to query or subscribe, he can receive 21 $ZAP instead of 14 $ZAP he has paid
 
