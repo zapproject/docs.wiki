@@ -36,7 +36,7 @@ Set up Oracle dir
 ## RUNNING a ZAP ORACLE
 
 
-​Change config.ts with your ZaAP Oracle's information and implement a response method.
+​Change config.ts with your ZAP Oracle's information and implement a response method.
 
 `yarn start`
 
