@@ -3,9 +3,9 @@
 
 **The Bonding & Unbonding process serves two primary functions:**
 
-1. Users can  purchase dots with $ZAP.
+1. Users can  purchase DOTS with $ZAP.
 
-2. Users can redeem (Dots) to receive $ZAP from Oracles.
+2. Users can redeem DOTS to receive $ZAP from Oracles.
 
 
 ## I. Tracking the Price of DOTS
@@ -82,6 +82,6 @@ By unbonding previously issued DOTS, $ZAP is sent back to the user’s wallet.
 ### 2. Delegate Bond
 
 
-A user may want to move data from the Oracle to a smart contract or directly to a dapp. In these cases, if a user wants to bond for someone else, a delegate bond method is used. The **_DelegateBond_** function makes this happen.
+A user may want to move data from the Oracle to a smart contract or directly to a Dapp. In these cases, if a user wants to bond for someone else, a delegate bond method is used. The **_`DelegateBond`_** function makes this happen.
 
 
