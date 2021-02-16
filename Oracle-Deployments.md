@@ -1,1 +1,0 @@
-Describe the necessary steps taken to have a oracle running, so that queries are able to be completed.
