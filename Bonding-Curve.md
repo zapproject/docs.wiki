@@ -90,7 +90,10 @@ For the following examples we have equation + encoding
 
 ## Example 1:
 ​
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/mTgspzY/assets-LZf-JHix-Ia6ja0-Kt-INp-L-Yj3-Ri-Kz4d-At-VSx-Dn-S-L-Ytom-UK-ngn7-Zoq-Ei-W-x-2.png" alt="assets-LZf-JHix-Ia6ja0-Kt-INp-L-Yj3-Ri-Kz4d-At-VSx-Dn-S-L-Ytom-UK-ngn7-Zoq-Ei-W-x-2" border="0"></a>
+
+
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/BNL3KH5/assets-LZf-JHix-Ia6ja0-Kt-INp-L-Yas-Jcfp-Ygty-HG-Fvu-L-Pkh-Xqd3n-Re-KT3c-A6-X-e.png" alt="assets-LZf-JHix-Ia6ja0-Kt-INp-L-Yas-Jcfp-Ygty-HG-Fvu-L-Pkh-Xqd3n-Re-KT3c-A6-X-e" border="0"></a>
 
