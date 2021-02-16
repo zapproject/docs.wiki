@@ -59,22 +59,27 @@ ZAP users may use their DOTS to pay for queries or by exchanging their DOTS back
 ## ZAP Bonding Curve Encoding
 
 
-NOTE: The ZAP Marketplace allows the user to manipulate and set bonding curves without inputting any mathematical formula. The manipulation of bonding curves has been simplified to a point-and-click. Nonetheless, the math behind those point-and-click functions are available:
+Pricing of services on the ZAP Platform is determined via a pricing mechanism set by the provider known as a Bonding Curve. This section demonstrates how users can set up their ZAP Bonding Curve.
 
-Curve Encoding
+**NOTE: By utilizing tools such as web-admin or CLI on the ZAP Platform, the user won't be required to know how to parse the curve encodings. The following however, provides a brief breakdown of how to encode/decode with a few examples.**
+
+## Curve Encoding
+
 ZAP curves are piecewise functions where each piecewise segment is a sum-of-powers polynomial.
  
-**c0x^0+c1x^1+c2x^2+...**
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/sHJpfxd/pasted-image-0.png" alt="pasted-image-0" border="0"></a>
  
 For example, a function of **2+x^2** would be assembled in the following form:
-**2+2x^2 => 2x^0+0x^1+2x^2**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/1zTrnQj/unnamed-4.png" alt="unnamed-4" border="0"></a>
  
 Users seeking a stable price, would input a constant. Such as the following:
-**3 => 3x^**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/88fS1M6/pasted-image-0-1.png" alt="pasted-image-0-1" border="0"></a>
  
 Since ZAP Bonding Curves are piecewise functions, the curves are encoded via integers as follows:
  
-**[n_1, c_0,c_1,...,c_n,l_1,n_2, c_0,c_1,...,c_n,l_2,...]**
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/D1ZyM9m/unnamed-5.png" alt="unnamed-5" border="0"></a>
  
  
  
@@ -100,9 +105,11 @@ For the following examples we have equation + encoding
 **[3,0,0,3,10000000000]**
  
 
-**0x^0+ 0x^1+3x^2** 
+
 
 This curve has 1 polynomial function, **3x^2**. This takes 3 terms in the sum of powers representation
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/0tz6m0L/unnamed-6.png" alt="unnamed-6" border="0"></a>
  
 
 Hence, there are 3 terms in the 1st polynomial, **[3,0,0,3,10000000000]**
@@ -115,10 +122,10 @@ Since the x-limit of the first term is **10000000000**, we use this for our l1 t
 ​
 ## Example 2:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/4tQCt48/unnamed-2.png" alt="unnamed-2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NmjGXnB/unnamed-7.png" alt="unnamed-7" border="0"></a>
 
 **[1,3,10,1,5,20,1,7,30,1,9,40,1,11,50]**
 
-Here there are 5 different piecewise functions that are all constants, so each consists of 1 term:
+Here we have 5 different piecewise functions that are all constants. Therefore, each consists of 1 term:
 
-**[3x^0, 5x^0, 7x^0, 9x^0, 11x^0]**
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/rmLnjWm/pasted-image-0-2.png" alt="pasted-image-0-2" border="0"></a>
