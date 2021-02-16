@@ -15,7 +15,7 @@ By bonding to a Token DOTS Endpoint, Users mint ERC20 tokens from the Oracle ass
 
 After approving a sufficient amount of $ZAP, users choose how many DOTS they want to bond. In the example below, the user is bonding to BTC_UP, which has a curve detail of  `1*10^18 * x = 1zap * x`
 
-**INSERT IMAGE HERE**
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/JvGGsYf/bondingwiznew.png" alt="bondingwiznew" border="0"></a>
 
 
 
