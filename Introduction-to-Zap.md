@@ -53,7 +53,7 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
 
 
 
-**More information about curation market:**
+**More information about curation markets:**
 
 `https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881`
 
@@ -64,19 +64,19 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
 
 
 
-## Using Bonding Curves w/DOTS in ZAP Contracts
+## Using Bonding Curves with DOTS in ZAP Contracts
 
-* ZAP Contract bonds help users and Oracles establish their data-feed service transactions in several ways:
+* The ZAP Bondage.sol smart contract help users establish their data-feed service transactions to Oracles in several ways:
   
-  *  Users Bond $ZAP for DOTS at a price set by Oracle on specific data feeds Endpoint or
+  *  Users bond $ZAP for DOTS at a price set by the Oracle on a specific data feed endpoint
 
-  * Users Unbond DOTS that are already bound to specific Endpoint for $ZAP
+  * Users unbond DOTS that are already bound to a specific endpoint in exchange for $ZAP
 
-* The Bond/Unbond process allows users to purchase DOTS with $ZAP and redeem DOTS to have the $ZAP sent to their address. The processes is:
+* The bond/unbond process allows users to purchase DOTS with $ZAP and unbond DOTS to have $ZAP sent to their address. The processes is:
 
-  * Bond $ZAP -> Receive DOTS -> Spend DOTS on queries/subscriptions
+  * Bond $ZAP -> Receive DOTS -> Spend DOTS on queries and/or subscriptions
 
-  * Unbond unused DOTS -> Received $ZAP back at price of the DOTS on the Bonding Curve
+  * Unbond unused DOTS -> Received $ZAP back at price of DOTS on the Bonding Curve
 
 
 * The $ZAP amount that will be required at bond or be refunded at unbond can be determined by 2 factors:
@@ -86,13 +86,13 @@ Users holding DOTS are incentivized to (**a**) bring others to participate in th
   * Current bound (DOTS) on that Endpoint
 
 
-**_`DOTS can be used not only to pay for queries, subscription service, but also for Endpoints speculation, Users can make more $ZAP by predicting if the Endpoint will have more DOTS bound to it in the future`_**
+**_`DOTS can be used not only to pay for queries, subscription service, but also for endpoint speculation, Users can make more $ZAP by predicting if the Endpoint will have a larger amount of DOTS bound to it in the future`_**
  
 
 
 ## Example
 
-* Alice is an Oracle that offers Endpoint  Price Prediction  with Bonding Curve **5 + x^2**
+* Alice is an Oracle that offers endpoint price prediction with a Bonding Curve **5 + x^2**
 
 * This Endpoint has 1 (DOTS) bound to it by some users
 
