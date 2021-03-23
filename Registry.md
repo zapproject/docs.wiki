@@ -1,1 +1,0 @@
-https://tech.zap.org/docs/platform_registry_Registry.html
