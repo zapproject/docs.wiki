@@ -12,7 +12,7 @@ A smart contract is a software program used to execute an agreement between at l
 Smart contracts can trigger economic activity autonomously on a blockchain based on the data that is provided to it and the conditions that are set in code. These coded agreements are recorded and stored on the blockchain’s distributed ledger. 
 
 
-<a href="https://ibb.co/QHJtKdx"><img src="https://i.ibb.co/X5WMC8G/pasted-image-0-3.png" alt="pasted-image-0-3" border="0"></a>)
+<a href="https://ibb.co/QHJtKdx"><img src="https://i.ibb.co/X5WMC8G/pasted-image-0-3.png" alt="pasted-image-0-3" border="0"></a>
 
 
 
@@ -31,11 +31,15 @@ Consider the above example. A wholesaler and a farming distributor create an agr
 
 # What are Oracles and Why do Smart Contracts Need Them?
 
-One issue, however, is that smart contracts are closed systems meaning that they are unable to access data from outside the blockchain network they are on. In order to solve this problem, blockchains need a device called an “Oracle.” An Oracle is the means by which off-chain information can be fed into a smart contract allowing economic activity to actuate autonomously. Oracles are essential for smart contracts to communicate with the outside world and are a necessity for the functionality of decentralized products which are dependent on accurate data. Without data, there is nothing to trigger the smart contract into acting.<a href="https://ibb.co/Mp1XqhW"><img src="https://i.ibb.co/924MRvz/pasted-image-0-4.png" alt="pasted-image-0-4" border="0"></a>)
+One issue, however, is that smart contracts are closed systems meaning that they are unable to access data from outside the blockchain network they are on. In order to solve this problem, blockchains need a device called an “Oracle.” An Oracle is the means by which off-chain information can be fed into a smart contract allowing economic activity to actuate autonomously. Oracles are essential for smart contracts to communicate with the outside world and are a necessity for the functionality of decentralized products which are dependent on accurate data. Without data, there is nothing to trigger the smart contract into acting.
+
+<a href="https://ibb.co/Mp1XqhW"><img src="https://i.ibb.co/924MRvz/pasted-image-0-4.png" alt="pasted-image-0-4" border="0"></a>
 
 
 # What’s the Oracle Problem?
-The greatest issue holding back the adoption and scalability of decentralized applications is the ability to aggregate accurate information in a decentralized way. The Oracle problem is the result of centralized Oracles which can be used to manipulate and attack decentralized networks and the smart contracts built on them. Nobody will put significant capital or assets at risk unless they have complete confidence that the data the smart contract receives is completely accurate.<a href="https://ibb.co/10T7hkM"><img src="https://i.ibb.co/VLTJrsx/pasted-image-0-5.png" alt="pasted-image-0-5" border="0"></a>)
+The greatest issue holding back the adoption and scalability of decentralized applications is the ability to aggregate accurate information in a decentralized way. The Oracle problem is the result of centralized Oracles which can be used to manipulate and attack decentralized networks and the smart contracts built on them. Nobody will put significant capital or assets at risk unless they have complete confidence that the data the smart contract receives is completely accurate.
+
+<a href="https://ibb.co/10T7hkM"><img src="https://i.ibb.co/VLTJrsx/pasted-image-0-5.png" alt="pasted-image-0-5" border="0"></a>
 
 
 # The Zap Protocol Solution
@@ -44,7 +48,8 @@ Zap Protocol solves this in two ways. The first way is to lower the barrier to e
 
 # What are Bonding Curves?
 Bonding Curves are a revolutionary technology acting as the backbone for many emerging decentralized projects and protocols. Zap Protocol not only coined the term “Bonding Curve” but was the first mainnet Bonding Curve and data Oracle platform to go live. Zap Bonding Curves allow anyone to tokenize their product or service and offer it on a fully liquid decentralized market. No order books, market makers, or centralized exchanges are needed. Rather, with Zap Bonding Curves you have drag and drop capabilities when designing the pricing index that works best for the tokenized product or service you provide. All the products and services created using Zap Protocol are powered by Bonding Curves. More information on how to interact with Zap Bonding Curves can be found, here. 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/Mfrrj2k/customizebondingcurve.gif" alt="customizebondingcurve" border="0"></a>)
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Mfrrj2k/customizebondingcurve.gif" alt="customizebondingcurve" border="0"></a>
 
 
 # Zap Dapps 
