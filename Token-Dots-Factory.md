@@ -1,1 +1,0 @@
-Token Dots Factory are created to help Zap Oracles create their own Token with Bonding Curve pricing. Tokens created from Factory are ERC20 tokens, the difference here is that Zap Oracles can reward early adopters with better pricing
