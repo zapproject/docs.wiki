@@ -1,4 +1,4 @@
-To Unbond from a Provider’s Endpoint, users sell their secondary tokens or DOTs back to the bonding curve based on the price point displayed on the Bonding Curve’s XY-axis. 
+To Unbond from a Provider’s Endpoint, users sell their secondary tokens or DOTs back to the Bonding Curve based on the price point displayed on the Bonding Curve’s XY-axis. 
  
 1. To Unbond, you must already be bonded to a Provider’s Endpoint.
 
