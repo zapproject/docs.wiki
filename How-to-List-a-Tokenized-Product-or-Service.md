@@ -10,9 +10,9 @@ _To become a data provider, select “List a New Oracle” and follow Zap Wizard
 
 
 ###  Initialize Curve
-* In this section, you will create your Endpoint’s immutable pricing index, or bonding curve. 
+* In this section, you will create your Endpoint’s immutable pricing index, or Bonding Curve. 
 * You have the ability to select from three preset curve types or can use Zap’s drag and drop Bonding Curve Initializer to generate your custom curve. Advanced users can design a curve with precision by directly entering the desired Coefficient Array.
-* Once you have a bonding curve that matches your needs, you can select “Next.”
+* Once you have a Bonding curve that matches your needs, you can select “Next.”
 
 
 ### Markdown File
@@ -53,9 +53,9 @@ _To become a data provider, select “List a New Oracle” and follow Zap Wizard
 
 
 ### Initialize Curve
-* In this section, you will create your Endpoint’s immutable pricing index, or bonding curve. 
+* In this section, you will create your Endpoint’s immutable pricing index, or Bonding curve. 
 * You have the ability to select from three preset curve types or can use Zap’s drag and drop Bonding Curve Initializer to generate your custom curve. Advanced users can design a curve with precision by directly entering the desired Coefficient Array.
-* Once you have a bonding curve that matches your needs, you can select “Next.”
+* Once you have a Bonding curve that matches your needs, you can select “Next.”
 
 
 ### Confirm Tokens
