@@ -8,3 +8,9 @@ To bond to a Provider’s Endpoint, users trade ZAP for redeemable secondary tok
 6. Wait for approval of the transaction on the blockchain.
 7. Once confirmed on the blockchain, you have successfully bonded your ZAP token and received your secondary token / DOT.
 
+<a href="https://ibb.co/1r1D0dv"><img src="https://i.ibb.co/LxmL0Jk/image.png" alt="image" border="0"></a>
+
+<a href="https://ibb.co/71vPZhX"><img src="https://i.ibb.co/0GqT65c/image-1.png" alt="image-1" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/4PRk26d/unnamed-8.png" alt="unnamed-8" border="0"></a>
+
