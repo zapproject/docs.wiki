@@ -2,7 +2,7 @@ To bond to a Provider’s Endpoint, users exchange ZAP for secondary tokens or D
  
 1. Visit the Oracle or Token Marketplace
 
-2. Find the tokenized product/service you would like to subscribe to.
+2. Find the oracle or tokenized product/service you would like to subscribe to.
 
 3. Click the “Bond” button for the desired Provider Endpoint.
 
