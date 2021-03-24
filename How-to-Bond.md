@@ -1,4 +1,4 @@
-To bond to a Provider’s Endpoint, users trade ZAP for redeemable secondary tokens or DOTs based on the price point displayed by the Bonding Curve. Reminder that you must first approve ZAP in order to bond.
+To bond to a Provider’s Endpoint, users exchange ZAP for secondary tokens or DOTs based on the price point allotted by the Bonding Curve. Reminder that you must first approve ZAP in order to bond.
  
 1. Visit the Oracle or Token Marketplace
 
