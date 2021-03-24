@@ -13,7 +13,7 @@ Bonding is a process whereby an individual locks their ZAP token to a service-sp
 # Unbonding
 
 
-Unbonding is when a user redeems their secondary token or subtoken or when a user sells those tokens back to the bonding curve smart contract for ZAP. Both situations would result in lowering the overall pool of ZAP and thus lowers the price of the Secondary Token or Subtoken for the next individual who Bonds.
+Unbonding is when a user redeems their secondary token or subtoken or when a user sells those tokens back to the bonding curve smart contract for ZAP. Both situations would result in lowering the overall pool of ZAP and thus lowers the price of the Secondary Token or subtoken for the next individual who Bonds.
 
 
 # Provider
@@ -29,6 +29,22 @@ An Endpoint represents the tokenized product or service you will receive when re
 # Subtoken (DOTS)
 
 
-‘DOTS’ are sub-tokens used within specific smart contract templates on the Zap Oracles Ecosystem. These templates are typically used for Oracles creation or subscriptions services. The ZAP Token is used to purchase a smart contract subtoken referred to as “DOTS” by bonding to the Provider’s Endpoint. DOTS can have an array of functions depending on the Endpoint service. Some of the functionalities of DOTs are:
+‘DOTS’ are sub-tokens used within specific smart contract templates on the Zap Oracles Ecosystem. These templates are typically used for Oracles creation or subscriptions services. The ZAP Token is used to purchase a smart contract subtoken referred to as “DOTS” by bonding to the Provider’s Endpoint. DOTS can have an array of functions depending on the Endpoint service. Some of the functionalities of DOTs are
 
 
+* Query an Oracle's Endpoint for a data feed, 1 DOT = 1 QUERY
+* Start a subscription service with an Endpoint 1 DOT = 1 BLOCK TIME
+* Speculate on the future price of a service provider’s DOT by holding and selling the DOT back for ZAP, rather than redeeming the DOT.
+* DOTS can not be traded or moved outside the Zap Smart Contract that issues them. 
+* DOTS are indivisible. 
+
+# Secondary Tokens
+
+
+Secondary Tokens are provider specific tokens that are issued by specific bonding curve smart contract templates. Unlike DOTS, the Secondary Tokens issued are based on different ethereum token standards and can be moved or traded outside the Zap Smart Contracts that issue them. 
+
+
+
+# Oracles
+
+Smart contracts are designed to execute on a curtain set of terms and conditions in a trustless and transparent manner. However, smart contracts face a dilemma in their inability to communicate with off-chain data. Smart contracts require oracles to feed them this off-chain data in order to trigger economic activity autonomously on the blockchain. 
