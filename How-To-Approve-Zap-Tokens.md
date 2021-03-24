@@ -9,7 +9,7 @@ Approve ZAP From Website:
 Approve ZAP From Platform:
 > Click on the Oracle or Token marketplace.
 > Select a Provider Endpoint to bond to.
-> Click the “Approve ZAP” button below the “bond to Oracle” button.
+> Click the “Approve ZAP” button below the “Bond to Oracle” button.
 > Select the number of ZAP to approve and confirm the transaction on your blockchain wallet.
 > Once the transaction is confirmed the approved ZAP can be used to access and acquire tokenized products and services. 
 
