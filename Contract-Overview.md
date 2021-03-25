@@ -49,3 +49,22 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 * Arbiter:0xf448c11f18a9aabaa8940a4641cae2e9fbe9ebd7
 * TokenDotFactory: 0x0A708D5c7579726D8DdC95420b1D5e17984BAd5b
 
+
+
+
+
+
+
+## Registry Contract
+
+<a href="https://ibb.co/m91MsG1"><img src="https://i.ibb.co/WkqY96q/Zap-Registry-contractdiagram.png" alt="Zap-Registry-contractdiagram" border="0"></a>
+
+## Bondage Contract
+
+<a href="https://ibb.co/Lp4cJdL"><img src="https://i.ibb.co/zfKB7Vy/Zap-Bondage-contract-png.png" alt="Zap-Bondage-contract-png" border="0"></a>
+
+
+
+
+
+
