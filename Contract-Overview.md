@@ -108,31 +108,4 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 [ZapJS Packages](https://zapproject.gitbook.io/zapproject/tools/zapjs-packages) are npm modules to help developers utilize Zap Contracts.
 
-_**Yarn or node is required**_
 
-$ yarn add @zapjs/provider
-
-
-Packages list :
-* zapjs
-* ​@zapjs/provider​
-* ​@zapjs/subscriber​
-* ​@zapjs/registry​
-* ​@zapjs/bondage​
-* ​@zapjs/dispatch​
-* ​@zapjs/arbiter​
-* ​@zapjs/zaptoken​
-
-
-Once the packages are installed, they can be used to call Zap Contracts:
-
-Example with @zapjs/provider package to create Oracle
-
-
-`​import {ZapProvider} from "@zapjs/provider"`
-
-`import * as Web3 from "web3"`
-
-`const myWeb3 = new Web3("nodeURL")`
-
-`const newOracle = new ZapProvider(yourAddress,{networkId:1,networkProvider:myWeb3})`
