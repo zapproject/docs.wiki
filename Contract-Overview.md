@@ -32,21 +32,21 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ### Mainnet Addresses:
 
-* Coordinator:0xb007eca49763f31edff95623ed6c23c8c1924a16
+* Coordinator: 0xb007eca49763f31edff95623ed6c23c8c1924a16
 * Registry: 0xc7ab7ffc4fc2f3c75ffb621f574d4b9c861330f0
-* Dispatch:0xac0f9620c5940085eb5f3a07210d890aa4ceee11
-* Bondage:0x188f79b0a8edc10ad53285c47c3feaa0d2716e83
-* Arbiter:0x131e22ae3e90f0eeb1fb739eaa62ea0290c3fbe1
-* Database:0x02647d32b2633cf89434d8f371658b6a74d55bf9
-* Token Dot Factory:0x73c082CC3bD5360B1003983752c3641D0d4E34f6
+* Dispatch: 0xac0f9620c5940085eb5f3a07210d890aa4ceee11
+* Bondage: 0x188f79b0a8edc10ad53285c47c3feaa0d2716e83
+* Arbiter: 0x131e22ae3e90f0eeb1fb739eaa62ea0290c3fbe1
+* Database: 0x02647d32b2633cf89434d8f371658b6a74d55bf9
+* Token Dot Factory: 0x73c082CC3bD5360B1003983752c3641D0d4E34f6
 
 ### Kovan Addresses:
 
-* Coordinator:0x0014f9acd4f4ad4ac65fec3dcee75736fd0a0230
-* Registry:0x321C850Bf38B96a942bED941A3E95E0b8DdC1F8E
-* Dispatch:0x6b6afd3fc0a7f47d48f9c5fc13375a40e70bbbd3
-* Bondage:0xffdff0c05d5566c50307dcbdc63b45e2e24a095d
-* Arbiter:0xf448c11f18a9aabaa8940a4641cae2e9fbe9ebd7
+* Coordinator: 0x0014f9acd4f4ad4ac65fec3dcee75736fd0a0230
+* Registry: 0x321C850Bf38B96a942bED941A3E95E0b8DdC1F8E
+* Dispatch: 0x6b6afd3fc0a7f47d48f9c5fc13375a40e70bbbd3
+* Bondage: 0xffdff0c05d5566c50307dcbdc63b45e2e24a095d
+* Arbiter: 0xf448c11f18a9aabaa8940a4641cae2e9fbe9ebd7
 * TokenDotFactory: 0x0A708D5c7579726D8DdC95420b1D5e17984BAd5b
 
 
@@ -126,10 +126,13 @@ Packages list :
 
 Once the packages are installed, they can be used to call Zap Contracts:
 
-`Example with @zapjs/provider package to create Oracle`
+Example with @zapjs/provider package to create Oracle
 
 
-​import {ZapProvider} from "@zapjs/provider"
-import * as Web3 from "web3"
-const myWeb3 = new Web3("nodeURL")
-const newOracle = new ZapProvider(yourAddress,{networkId:1,networkProvider:myWeb3})
+`​import {ZapProvider} from "@zapjs/provider"`
+
+`import * as Web3 from "web3"`
+
+`const myWeb3 = new Web3("nodeURL")`
+
+`const newOracle = new ZapProvider(yourAddress,{networkId:1,networkProvider:myWeb3})`
