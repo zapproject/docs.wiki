@@ -64,7 +64,72 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 <a href="https://ibb.co/Lp4cJdL"><img src="https://i.ibb.co/zfKB7Vy/Zap-Bondage-contract-png.png" alt="Zap-Bondage-contract-png" border="0"></a>
 
 
+## Dispatch Contract
+
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/dKgyHsP/unnamed-10.png" alt="unnamed-10" border="0"></a>
+
+
+
+## Arbiter Contract
+
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/tDqtxR9/Arbitercontract-diagram.png" alt="Arbitercontract-diagram" border="0"></a>
+
+
+
+# Additional Contracts & Packages
+
+
+## Provider Contract
+
+<a href="https://ibb.co/qnb5gXS"><img src="https://i.ibb.co/4fBdS9q/Providercontract-diagram.png" alt="Providercontract-diagram" border="0"></a>
+
+
+
+## Subscriber Contract
+
+<a href="https://ibb.co/NFYs5Lx"><img src="https://i.ibb.co/wd6RVKy/pasted-image-0-9.png" alt="pasted-image-0-9" border="0"></a>
+
+
+## Token Factory 
+
+
+<a href="https://ibb.co/VgRfS7R"><img src="https://i.ibb.co/T4698V6/Token-Dot-Factory-diagram.png" alt="Token-Dot-Factory-diagram" border="0"></a>
 
 
 
 
+# Legacy Contracts & Packages
+
+
+
+## ZapJS Packages
+
+[ZapJS Packages](https://zapproject.gitbook.io/zapproject/tools/zapjs-packages) are npm modules to help developers utilize Zap Contracts.
+
+_**Yarn or node is required**_
+
+$ yarn add @zapjs/provider
+
+
+Packages list :
+* zapjs
+* ​@zapjs/provider​
+* ​@zapjs/subscriber​
+* ​@zapjs/registry​
+* ​@zapjs/bondage​
+* ​@zapjs/dispatch​
+* ​@zapjs/arbiter​
+* ​@zapjs/zaptoken​
+
+
+Once the packages are installed, they can be used to call Zap Contracts:
+
+`Example with @zapjs/provider package to create Oracle`
+
+
+​import {ZapProvider} from "@zapjs/provider"
+import * as Web3 from "web3"
+const myWeb3 = new Web3("nodeURL")
+const newOracle = new ZapProvider(yourAddress,{networkId:1,networkProvider:myWeb3})
