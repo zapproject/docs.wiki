@@ -57,25 +57,24 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ## Registry Contract
 
-<a href="https://ibb.co/m91MsG1"><img src="https://i.ibb.co/WkqY96q/Zap-Registry-contractdiagram.png" alt="Zap-Registry-contractdiagram" border="0"></a>
+<a href="https://ibb.co/0CFMR1b"><img src="https://i.ibb.co/wSwWF8m/image.png" alt="image" border="0"></a>
 
 ## Bondage Contract
 
-<a href="https://ibb.co/Lp4cJdL"><img src="https://i.ibb.co/zfKB7Vy/Zap-Bondage-contract-png.png" alt="Zap-Bondage-contract-png" border="0"></a>
+<a href="https://ibb.co/MBngRxN"><img src="https://i.ibb.co/VwVLvcB/image.png" alt="image" border="0"></a>
 
 
 ## Dispatch Contract
 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/dKgyHsP/unnamed-10.png" alt="unnamed-10" border="0"></a>
+<a href="https://ibb.co/zfH2kK3"><img src="https://i.ibb.co/3hYFJtx/image.png" alt="image" border="0"></a>
 
 
 
 ## Arbiter Contract
 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/tDqtxR9/Arbitercontract-diagram.png" alt="Arbitercontract-diagram" border="0"></a>
-
+<a href="https://ibb.co/zVj5cxB"><img src="https://i.ibb.co/9HzvXg1/image.png" alt="image" border="0"></a>
 
 
 # Additional Contracts & Packages
@@ -83,7 +82,7 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ## Provider Contract
 
-<a href="https://ibb.co/qnb5gXS"><img src="https://i.ibb.co/4fBdS9q/Providercontract-diagram.png" alt="Providercontract-diagram" border="0"></a>
+<a href="https://ibb.co/6yWm1vS"><img src="https://i.ibb.co/4FV7YsL/image.png" alt="image" border="0"></a>
 
 
 
@@ -95,10 +94,12 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 ## Token Factory 
 
 
-<a href="https://ibb.co/VgRfS7R"><img src="https://i.ibb.co/T4698V6/Token-Dot-Factory-diagram.png" alt="Token-Dot-Factory-diagram" border="0"></a>
+<a href="https://ibb.co/MBngRxN"><img src="https://i.ibb.co/VwVLvcB/image.png" alt="image" border="0"></a>
 
 
+## Curve Contract
 
+<a href="https://ibb.co/K6QQFVR"><img src="https://i.ibb.co/Y2KKpfY/image.png" alt="image" border="0"></a>
 
 
 
