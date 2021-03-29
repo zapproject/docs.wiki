@@ -89,7 +89,7 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ## Subscriber Contract
 
-<a href="https://ibb.co/NFYs5Lx"><img src="https://i.ibb.co/wd6RVKy/pasted-image-0-9.png" alt="pasted-image-0-9" border="0"></a>
+<a href="https://ibb.co/DbmNJp8"><img src="https://i.ibb.co/1nB3g6d/image.png" alt="image" border="0"></a>
 
 
 ## Token Factory 
