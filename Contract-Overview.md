@@ -61,7 +61,7 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ## Bondage Contract
 
-<a href="https://ibb.co/MBngRxN"><img src="https://i.ibb.co/VwVLvcB/image.png" alt="image" border="0"></a>
+<a href="https://ibb.co/QFbLmDR"><img src="https://i.ibb.co/TBv6hWS/image.png" alt="image" border="0"></a>
 
 
 ## Dispatch Contract
