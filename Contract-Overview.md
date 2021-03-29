@@ -100,12 +100,10 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 
 
-# Legacy Contracts & Packages
 
 
 
-## ZapJS Packages
 
-[ZapJS Packages](https://zapproject.gitbook.io/zapproject/tools/zapjs-packages) are npm modules to help developers utilize Zap Contracts.
+
 
 
