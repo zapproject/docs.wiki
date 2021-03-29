@@ -94,8 +94,7 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 ## Token Factory 
 
 
-<a href="https://ibb.co/MBngRxN"><img src="https://i.ibb.co/VwVLvcB/image.png" alt="image" border="0"></a>
-
+<a href="https://ibb.co/KzdcX2j"><img src="https://i.ibb.co/dJFsrP0/image.png" alt="image" border="0"></a>
 
 ## Curve Contract
 
