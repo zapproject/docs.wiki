@@ -1,4 +1,4 @@
-``# Main Zap Protocol Contracts 
+# Main Zap Protocol Contracts 
 
 Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Mainnet and Kovan Testnet also available) and define the functionality and interactions between entities using the Zap Protocol. Zap Contracts are the backbone of the Zap Protocol and provide keys features such as:
 
@@ -32,13 +32,13 @@ Zap Protocol’s platform smart contracts exist on the Ethereum blockchain (Main
 
 ### Mainnet Addresses:
 
-* Coordinator: 0xb007eca49763f31edff95623ed6c23c8c1924a16
-* Registry: 0xc7ab7ffc4fc2f3c75ffb621f574d4b9c861330f0
-* Dispatch: 0xac0f9620c5940085eb5f3a07210d890aa4ceee11
-* Bondage: 0x188f79b0a8edc10ad53285c47c3feaa0d2716e83
-* Arbiter: 0x131e22ae3e90f0eeb1fb739eaa62ea0290c3fbe1
-* Database: 0x02647d32b2633cf89434d8f371658b6a74d55bf9
-* Token Dot Factory: 0x73c082CC3bD5360B1003983752c3641D0d4E34f6
+* Coordinator: [0xb007eca49763f31edff95623ed6c23c8c1924a16](https://etherscan.io/address/0xb007eca49763f31edff95623ed6c23c8c1924a16)
+* Registry: [0xc7ab7ffc4fc2f3c75ffb621f574d4b9c861330f0](https://etherscan.io/address/0xc7ab7ffc4fc2f3c75ffb621f574d4b9c861330f0)
+* Dispatch: [0xac0f9620c5940085eb5f3a07210d890aa4ceee11](https://etherscan.io/address/0xac0f9620c5940085eb5f3a07210d890aa4ceee11)
+* Bondage: [0x188f79b0a8edc10ad53285c47c3feaa0d2716e83](https://etherscan.io/address/0x188f79b0a8edc10ad53285c47c3feaa0d2716e83)
+* Arbiter: [0x131e22ae3e90f0eeb1fb739eaa62ea0290c3fbe1](https://etherscan.io/address/0x131e22ae3e90f0eeb1fb739eaa62ea0290c3fbe1)
+* Database: [0x02647d32b2633cf89434d8f371658b6a74d55bf9](https://etherscan.io/address/0x02647d32b2633cf89434d8f371658b6a74d55bf9#readContract)
+* Token Dot Factory: [0x73c082CC3bD5360B1003983752c3641D0d4E34f6](https://etherscan.io/address/0x73c082CC3bD5360B1003983752c3641D0d4E34f6#readContract)
 
 ### Kovan Addresses:
 
