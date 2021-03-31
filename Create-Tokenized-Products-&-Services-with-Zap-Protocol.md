@@ -44,12 +44,12 @@ Users can create mutually agreed upon governance arrangements through Bonding Cu
 
 * Decentralized Futures Market
 
-Two bonding curves are created to issue long and short position tokens on an asset. After a pre-set period of time, the smart contract will check the price of the asset. The losing curve pays out the staked value as a dividend to the holders of the winning curve’s token.
+Two Bonding Curves are created to issue long and short position tokens on an asset. After a pre-set period of time, the smart contract will check the price of the asset. The losing curve pays out the staked value as a dividend to the holders of the winning curve’s token.
 
 
 * Decentralized Bounties and Competitions
  
-Generate one master Bonding Curve with a problem to be solved, and individuals stake value to this curve. Participants who want to enter the competition would each have their own bonding curve. The community would then speculate on who they believe to be the winner by staking to one of the competitors' curves. If the bounty is satisfied the winner would receive the original master value with the speculators on that winner receiving the value staked by the losing curves.
+Generate one master Bonding Curve with a problem to be solved, and individuals stake value to this curve. Participants who want to enter the competition would each have their own Bonding Curve. The community would then speculate on who they believe to be the winner by staking to one of the competitors' curves. If the bounty is satisfied the winner would receive the original master value with the speculators on that winner receiving the value staked by the losing curves.
 
 
 
