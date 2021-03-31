@@ -4,6 +4,8 @@ Blockchain technology is coded in accordance with game-theoretical concepts such
 
 Transactional data is stored, as mentioned, in a distributed ‘database’ or ledger, known as the blockchain. The data is collected into groups known as ‘blocks’. Each block contains the hashed data of the previous block. The data is permanent and cannot be undone once it is recorded to the blockchain.  Any attempt to change the blockchain ledger would be evident as the slightest change to the hashed data will return a completely different result. Various blockchains and the vast layers of technology built upon them continue to disrupt traditional centralized systems.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/1vQ1Qfj/unnamed-13.png" alt="unnamed-13" border="0"></a>
+
 
 # What are Smart Contracts?
 
