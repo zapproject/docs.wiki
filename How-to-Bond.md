@@ -14,7 +14,7 @@ To bond to a Provider’s Endpoint, users exchange ZAP for secondary tokens or D
 
 7. Once confirmed on the blockchain, you have successfully bonded your ZAP token and received your secondary token / DOT.
 
-<a href="https://ibb.co/1r1D0dv"><img src="https://i.ibb.co/LxmL0Jk/image.png" alt="image" border="0"></a>
+<a href="https://ibb.co/mXmPFNG"><img src="https://i.ibb.co/2swpYZy/Bondingprebond.png" alt="Bondingprebond" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>photo upload website</a><br />
 
 <a href="https://ibb.co/FHRttY2"><img src="https://i.ibb.co/PDq88WK/Bondconfirmpropmpt.png" alt="Bondconfirmpropmpt" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>photo upload website</a><br />
 
