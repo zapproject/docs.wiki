@@ -4,7 +4,7 @@ Blockchain technology is coded in accordance with game-theoretical concepts such
 
 Transactional data is stored, as mentioned, in a distributed ‘database’ or ledger, known as the blockchain. The data is collected into groups known as ‘blocks’. Each block contains the hashed data of the previous block. The data is permanent and cannot be undone once it is recorded to the blockchain.  Any attempt to change the blockchain ledger would be evident as the slightest change to the hashed data will return a completely different result. Various blockchains and the vast layers of technology built upon them continue to disrupt traditional centralized systems.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/1vQ1Qfj/unnamed-13.png" alt="unnamed-13" border="0"></a>
+<a href="https://ibb.co/nmqB7tN"><img src="https://i.ibb.co/PjsMc0v/Infografia-v2-BLOCKCHAIN-2-Mesa-de-trabajo-1.png" alt="Infografia-v2-BLOCKCHAIN-2-Mesa-de-trabajo-1" border="0"></a>
 
 
 # What are Smart Contracts?
@@ -14,7 +14,7 @@ A smart contract is a software program used to execute an agreement between at l
 Smart contracts can trigger economic activity autonomously on a blockchain-based on the data that is provided to it and the conditions that are set in code. These coded agreements are recorded and stored on the blockchain’s distributed ledger. 
 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/fMDJDsH/Zap-Oracles-Doc-Graphics-1.png" alt="Zap-Oracles-Doc-Graphics-1" border="0"></a>
+<a href="https://ibb.co/s3vbBjB"><img src="https://i.ibb.co/PCZFSxS/Infografia-v2-SMARTCONTRACT-02.png" alt="Infografia-v2-SMARTCONTRACT-02" border="0"></a>
 
 
 
@@ -35,7 +35,7 @@ Consider the above example. A wholesaler and a farming distributor create an agr
 
 One issue, however, is that smart contracts are closed systems meaning that they are unable to access data from outside the blockchain network they are on. In order to solve this problem, blockchains need a device called an “Oracle.” An Oracle is the means by which off-chain information can be fed into a smart contract allowing economic activity to actuate autonomously. Oracles are essential for smart contracts to communicate with the outside world and are a necessity for the functionality of decentralized products which are dependent on accurate data. Without data, there is nothing to trigger the smart contract into acting.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/XDpx5ZC/unnamed-12.png" alt="unnamed-12" border="0"></a>
+<a href="https://ibb.co/6R6LxrQ"><img src="https://i.ibb.co/RpLdmY8/Infografia-v2-ORACLES-03.png" alt="Infografia-v2-ORACLES-03" border="0"></a>
 
 
 # What’s the Oracle Problem?
