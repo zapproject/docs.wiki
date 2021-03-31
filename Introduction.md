@@ -45,6 +45,8 @@ The greatest issue holding back the adoption and scalability of decentralized ap
 # The Zap Protocol Solution
 Zap Protocol solves this in two ways. The first way is to lower the barrier to entry for being able to tokenize and sell one's data by offering smart contract templates with point and click functionality. This encourages a robust marketplace enabling more competition among competing decentralized services.
 
+<a href="https://ibb.co/bLyvRtM"><img src="https://i.ibb.co/RPM648k/Infografia-v2-SOLUTION-05.png" alt="Infografia-v2-SOLUTION-05" border="0"></a>
+
 
 # What are Bonding Curves?
 Bonding Curves are a revolutionary technology acting as the backbone for many emerging decentralized projects and protocols. Zap Protocol not only coined the term “Bonding Curve” but was the first mainnet Bonding Curve and data Oracle platform to go live. Zap Bonding Curves allow anyone to tokenize their product or service and offer it on a fully liquid decentralized market. No order books, market makers, or centralized exchanges are needed. Rather, with Zap Bonding Curves you have drag and drop capabilities when designing the pricing index that works best for the tokenized product or service you provide. All the products and services created using Zap Protocol are powered by Bonding Curves. More information on how to interact with Zap Bonding Curves can be found, here. 
