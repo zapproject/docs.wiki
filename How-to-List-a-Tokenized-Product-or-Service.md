@@ -1,4 +1,4 @@
-_To become a data provider, select “List a New Oracle” and follow Zap Wizard guide._
+_To become a data provider, select “List a New Oracle” and follow the Zap Wizard guide._
 ###  Endpoint Name
 * This requires an Ethereum Address, Provider Title, Endpoint Name. As an option, you can also add a Broker Address. This information will be displayed on the platform.
 * Press “Next.”
@@ -10,7 +10,7 @@ _To become a data provider, select “List a New Oracle” and follow Zap Wizard
 
 
 ###  Initialize Curve
-* In this section, you will create your Endpoint’s immutable pricing index, or Bonding Curve. 
+* In this section, you will create your Endpoint’s immutable pricing index or Bonding Curve. 
 * You have the ability to select from three preset curve types or can use Zap’s drag and drop Bonding Curve Initializer to generate your custom curve. Advanced users can design a curve with precision by directly entering the desired Coefficient Array.
 * Once you have a Bonding curve that matches your needs, you can select “Next.”
 
@@ -44,7 +44,7 @@ _To become a data provider, select “List a New Oracle” and follow Zap Wizard
 
 
 ### Artifact Selection
-* Providers can set the artifact for the token they are generating by using the drop down menu.
+* Providers can set the artifact for the token they are generating by using the drop-down menu.
 
 
 ### Max Secondary Tokens
@@ -53,7 +53,7 @@ _To become a data provider, select “List a New Oracle” and follow Zap Wizard
 
 
 ### Initialize Curve
-* In this section, you will create your Endpoint’s immutable pricing index, or Bonding curve. 
+* In this section, you will create your Endpoint’s immutable pricing index or Bonding curve. 
 * You have the ability to select from three preset curve types or can use Zap’s drag and drop Bonding Curve Initializer to generate your custom curve. Advanced users can design a curve with precision by directly entering the desired Coefficient Array.
 * Once you have a Bonding curve that matches your needs, you can select “Next.”
 
