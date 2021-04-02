@@ -8,7 +8,7 @@ To Unbond from a Provider’s Endpoint, users sell their secondary tokens or DOT
 
 4. Select the “Unbond” tab and enter and review your transaction.
 
-5. XYZ(need to see trying to get back on the platform)
+5. 
 
 6. Wait for approval of the transaction on the blockchain.
 
