@@ -41,8 +41,6 @@ One issue, however, is that smart contracts are closed systems meaning that they
 # What’s the Oracle Problem?
 The greatest issue holding back the adoption and scalability of decentralized applications is the ability to aggregate accurate information in a decentralized way. The Oracle problem is the result of centralized Oracles which can be used to manipulate and attack decentralized networks and the smart contracts built on them. Nobody will put significant capital or assets at risk unless they have complete confidence that the data the smart contract receives is completely accurate.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/VTH2rN1/Zap-Oracle-10.png" alt="Zap-Oracle-10" border="0"></a>
-
 
 # The Zap Protocol Solution
 Zap Protocol solves this in two ways. The first way is to lower the barrier to entry for being able to tokenize and sell one's data by offering smart contract templates with point and click functionality. This encourages a robust marketplace enabling more competition among competing decentralized services.
