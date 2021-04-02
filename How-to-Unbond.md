@@ -2,7 +2,7 @@ To Unbond from a Provider’s Endpoint, users sell their secondary tokens or DOT
  
 1. To Unbond, you must already be Bonded to a Provider’s Endpoint.
 
-2. Select “Filter by My Oracles” in order to see which Endpoints you are bonded to.
+2. Select “Filter by My Oracles” in order to see which Endpoints you are Bonded to.
 
 3. From the filtered list, select the Endpoint you desire to Unbond from.
 
