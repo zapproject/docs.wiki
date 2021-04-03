@@ -8,11 +8,9 @@ To Unbond from a Provider’s Endpoint, users sell their secondary tokens or DOT
 
 4. Select the “Unbond” tab and enter and review your transaction.
 
-5. 
+5. Wait for approval of the transaction on the blockchain.
 
-6. Wait for approval of the transaction on the blockchain.
-
-7. Once confirmed on the blockchain, you have successfully Unbonded and received back your ZAP token in exchange for the secondary token/subtoken you previously held.
+6. Once confirmed on the blockchain, you have successfully Unbonded and received back your ZAP token in exchange for the secondary token/subtoken you previously held.
 
 <a href="https://ibb.co/dt4ckrT"><img src="https://i.ibb.co/kJ2yqx7/pasted-image-0-6.png" alt="pasted-image-0-6" border="0"></a>
 
