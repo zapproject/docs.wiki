@@ -18,5 +18,5 @@ To bond to a Provider’s Endpoint, users exchange ZAP for secondary tokens or D
 
 <a href="https://ibb.co/FHRttY2"><img src="https://i.ibb.co/PDq88WK/Bondconfirmpropmpt.png" alt="Bondconfirmpropmpt" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
 
-<a href="https://ibb.co/mc6FC2V"><img src="https://i.ibb.co/d5GJ0Vw/Bondconfirmation.png" alt="Bondconfirmation" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>photo upload website</a><br />
+<a href="https://ibb.co/mc6FC2V"><img src="https://i.ibb.co/d5GJ0Vw/Bondconfirmation.png" alt="Bondconfirmation" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
 
