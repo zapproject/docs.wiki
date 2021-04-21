@@ -2,7 +2,7 @@
 
 <a href="https://ibb.co/GtXWdRN"><img src="https://i.ibb.co/jWdy8Ds/0-3z-Ezi-XMz-Ubcnm-D70-2.png" alt="0-3z-Ezi-XMz-Ubcnm-D70-2" border="0"></a>
 
-This image above displays a basic x² Bonding Curve. The curve represents the immutable price that is created by the provider issuing the service or product before launching. It is along this curve that the secondary tokens price is reflected. More specifically, the X-axis represents the ZAP pool balance and the Y-axis represents the Secondary Token’s price. So as more ZAP is pooled, based on the Bonding Curve above, the price for the Secondary Token will increase at an exponential rate. The Zap Bonding Curve Initializer provides for drag and drop capabilities when customizing your pricing index.
+This image above displays a basic x² Bonding Curve. The curve represents the immutable price that is created by the provider issuing the service or product before launching. It is along this curve that the secondary tokens price is reflected. More specifically, the X-axis represents the ZAP pool balance and the Y-axis represents the Secondary Token’s price. So as more ZAP is pooled, based on the Bonding Curve above, the price for the Secondary Token will increase at an exponential rate. The Zap Bonding Curve Initializer allows for the customization of your pricing index using its drag-and-drop capabilities.
 
 
 # Bonding
