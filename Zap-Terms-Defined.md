@@ -7,7 +7,7 @@ This image above displays a basic x² Bonding Curve. The curve represents the im
 
 # Bonding
 
-Bonding is a process whereby an individual locks their ZAP token to a service-specific Bonding Curve smart contract pool in order to receive a redeemable secondary token or subtoken. Prior to bonding ZAP tokens, individuals will be able to see how many secondary tokens or sub tokens they will receive as a result of bonding. Individuals are able to purchase as many tokens as they are able to afford based on the predetermined pricing index. 
+Bonding is a process whereby an individual commits their ZAP token to a service-specific Bonding Curve smart contract pool in order to receive a redeemable secondary token or subtoken. Prior to bonding ZAP tokens, individuals will be able to see how many secondary tokens or sub tokens they will receive as a result of bonding. Individuals are able to purchase as many tokens as they are able to afford based on the predetermined pricing index. 
  
 
 # Unbonding
