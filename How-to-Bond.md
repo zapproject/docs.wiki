@@ -1,6 +1,5 @@
-To bond to a Provider’s Endpoint, users exchange ZAP for secondary tokens or DOTs based on the price point allocated by the Bonding Curve. You must first approve ZAP in order to bond.
- 
-1. Type in the amount of the selected tokens to mint in the upper field.
+
+ 1. Type in the amount of the selected tokens to mint in the upper field.
 
 2. The lower field outputs the estimated ZAP Tokens needed to bond based on the current ratio of ZAP/TOKEN.
 
